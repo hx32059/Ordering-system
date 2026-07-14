@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- 模拟二维码图案 -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M10,10h25v25H10zM12,12h21v21H12zM15,15h15v15H15zM18,18h9v9H18z" />
+    <path
+        android:fillColor="#333333"
+        android:pathData="M65,10h25v25H65zM67,12h21v21H67zM70,15h15v15H70zM73,18h9v9H73z" />
+    <path
+        android:fillColor="#333333"
+        android:pathData="M10,65h25v25H10zM12,67h21v21H12zM15,70h15v15H15zM18,73h9v9H18z" />
+    <path
+        android:fillColor="#333333"
+        android:pathData="M40,10h5v5H40zM50,10h5v5H50zM40,20h5v5H40zM55,20h5v5H55zM45,30h5v5H45zM50,40h5v5H50zM40,45h5v5H40zM60,40h5v5H60zM40,55h5v5H40zM50,55h5v5H50zM60,55h5v5H60zM70,55h5v5H70zM80,55h5v5H80zM90,55h5v5H90zM45,65h5v5H45zM55,65h5v5H55zM65,65h5v5H65zM75,65h5v5H75zM85,65h5v5H85zM40,75h5v5H40zM50,75h5v5H50zM60,75h5v5H60zM70,75h5v5H70zM80,75h5v5H80zM90,75h5v5H90zM45,85h5v5H45zM55,85h5v5H55zM65,85h5v5H65zM75,85h5v5H75zM85,85h5v5H85zM40,90h5v5H40zM50,90h5v5H50zM60,90h5v5H60zM70,90h5v5H70zM80,90h5v5H80zM90,90h5v5H90z" />
+</vector>
